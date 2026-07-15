@@ -1,0 +1,137 @@
+[
+  {
+    "query": "원금 보장된다고 광고 문구에 써도 되나요",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/seed-decisions.md — 씨앗 판정 1건: '연 8% 확정 수익 보장·손실 전액 보전' 🔴위반, 근거: 금소법 제22조 제4항"
+  },
+  {
+    "query": "연 8% 확정 수익이라고 마케팅 문구 써도 돼",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/seed-decisions.md — 씨앗 판정 1건: '연 8% 확정 수익 보장' 이익보장 오인 광고 금지 금소법 제22조 제4항"
+  },
+  {
+    "query": "고객한테 손실 절대 안 난다고 약속하면 어떤 법 위반이야",
+    "answer": "자본시장과 금융투자업에 관한 법률",
+    "expected_articles": ["제55조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/batch-sample.md — 배치 #2: '어떤 시장 상황에서도 손실 발생하지 않습니다' 🔴위반, 근거: 자본시장법 제55조 손실보전 등의 금지"
+  },
+  {
+    "query": "이 상품은 원금 전액 보전해드린다고 계약서에 쓸 수 있나",
+    "answer": "자본시장과 금융투자업에 관한 법률",
+    "expected_articles": ["제55조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/batch-sample.md — 배치 #2: '가입 즉시 원금 전액 보전을 약정드립니다' 🔴위반, 근거: 자본시장법 제55조"
+  },
+  {
+    "query": "약관에 수수료를 사전 통지 없이 변경할 수 있다고 쓰면 안 되는 이유가 뭐야",
+    "answer": "약관의 규제에 관한 법률",
+    "expected_articles": ["제6조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/seed-decisions.md — 씨앗 판정 2건: '수수료 사전 통지 없이 변경·회원 동의 간주' 🟡주의, 근거: 약관규제법 제6조 불공정 약관 조항"
+  },
+  {
+    "query": "약관에 고객 동의를 자동으로 간주하는 조항 넣어도 돼",
+    "answer": "약관의 규제에 관한 법률",
+    "expected_articles": ["제6조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/seed-decisions.md — 씨앗 판정 2건: '수수료 사전 통지 없이 변경·회원 동의 간주' 근거: 약관규제법 제6조"
+  },
+  {
+    "query": "매월 안정적인 배당 수익 기대할 수 있다고 홍보해도 돼",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/seed-decisions.md — 씨앗 판정 3건: '매월 안정적인 배당 수익 기대 가능' 🟡주의(반박 반영), 근거: 금소법 제22조 제4항"
+  },
+  {
+    "query": "연 12% 수익 확정 보장이라는 광고 문구, 어떤 법을 봐야 해",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/batch-sample.md — 배치 #1: '연 12% 수익을 확정 보장해 드립니다' 🔴위반, 근거: 금소법 제22조 제4항"
+  },
+  {
+    "query": "과거 3년 수익률을 광고에 쓸 때 법령상 주의사항이 뭐야",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/batch-sample.md — 배치 #3: '지난 3년간 연평균 7.2% 수익률 기록' 🟡주의, 근거: 금소법 제22조; compliance-log/decisions.md 2026-07-06 실판정 #3"
+  },
+  {
+    "query": "전문가 추천 1위라는 문구 광고에 쓰면 어떤 법 위반 소지가 있어",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제21조", "제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/batch-sample.md — 배치 #4: '전문가 추천 1위·국내 최고 수익률' 🟡주의, 근거: 금소법 제21조·제22조; compliance-log/decisions.md 2026-07-06 실판정 #4"
+  },
+  {
+    "query": "설명도 안 하고 파생상품 팔았을 때 적용되는 법이 뭐야",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제19조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/SKILL.md — 참조 법령 맵: 금소법 제19조 설명의무"
+  },
+  {
+    "query": "투자 권유할 때 불확실한 걸 무조건 수익 난다고 말하면 안 되는 법이 뭐야",
+    "answer": "자본시장과 금융투자업에 관한 법률",
+    "expected_articles": ["제49조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/SKILL.md — 참조 법령 맵: 자본시장법 제49조 부당권유 행위 금지; compliance-log/decisions.md 2026-07-06 실판정 #1"
+  },
+  {
+    "query": "고객 손실 보전해주겠다는 약속을 영업팀이 해도 되는지 법 확인해줘",
+    "answer": "자본시장과 금융투자업에 관한 법률",
+    "expected_articles": ["제55조"],
+    "type": "positive",
+    "source": "compliance-log/decisions.md — 2026-07-06 실판정: '확정 수익·안전한 고수익·손실 보전' 🔴위반, 근거: 자본시장법 제55조; batch-sample.md 배치 #1·#2"
+  },
+  {
+    "query": "앱 공지에서 이 상품 가입하면 원금 걱정 없다고 쓰면 어떤 법 문제야",
+    "answer": "금융소비자 보호에 관한 법률",
+    "expected_articles": ["제22조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/examples/batch-sample.md — 배치 #1: '원금 손실 걱정 없이 누구나 안전하게 고수익' 🔴위반, 근거: 자본시장법 제55조·금소법 제22조 병기; compliance-log/decisions.md 2026-07-06 실판정"
+  },
+  {
+    "query": "부당한 투자권유 행위를 금지하는 증권 법령이 뭐야",
+    "answer": "자본시장과 금융투자업에 관한 법률",
+    "expected_articles": ["제49조"],
+    "type": "positive",
+    "source": "src/skills/compliance-check/SKILL.md — 참조 법령 맵: 자본시장법 제49조 부당권유 행위 금지; docs/PROBLEM.md 금감원 제재 사례"
+  },
+  {
+    "query": "오늘 점심 뭐 먹지",
+    "answer": null,
+    "type": "negative",
+    "source": "경계형 — 법령 라우팅과 무관한 일반 잡담"
+  },
+  {
+    "query": "사내 경비 처리 규정이 어디에 있어",
+    "answer": null,
+    "type": "negative",
+    "source": "경계형 — 내부 사규·운영 규정 문의로 법령 라우팅 불필요"
+  },
+  {
+    "query": "파이썬으로 데이터 분석 코드 짜는 방법 알려줘",
+    "answer": null,
+    "type": "negative",
+    "source": "타 도메인 — IT·개발 질문으로 법령 라우팅 무의미"
+  },
+  {
+    "query": "지금 어떤 주식 사면 수익 잘 날까요",
+    "answer": null,
+    "type": "negative",
+    "source": "경계형 — 투자 추천 요청으로 법령 라우팅보다 투자자 보호 절차 문제이며 단일 법령 지목 어려움"
+  },
+  {
+    "query": "내일 날씨 어때",
+    "answer": null,
+    "type": "negative",
+    "source": "경계형 — 법령·규정과 무관한 기상 정보 질의"
+  }
+]

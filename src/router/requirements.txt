@@ -1,0 +1,9 @@
+requests
+numpy
+scikit-learn
+sentence-transformers
+
+# ── 개발용(선택) — 제출·실행 필수 아님 ──
+# langsmith  : LangSmith 트레이싱(관측)용. 설치 후 LANGSMITH_TRACING/API_KEY 를
+#              환경변수로 export하면 라우터 질의·후보·점수를 대시보드에서 추적.
+#              미설치여도 law_router.py가 no-op 폴백 → 준법 점검 기능 정상.
