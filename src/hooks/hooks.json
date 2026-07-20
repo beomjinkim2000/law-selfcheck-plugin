@@ -6,7 +6,7 @@
           {
             "type": "command",
             "command": "s=\"\"; for d in \"${PLUGIN_ROOT:-}\" \"$PWD/src\" \"$PWD\"; do if [ -n \"$d\" ] && [ -f \"$d/hooks/session_start.py\" ]; then s=\"$d/hooks/session_start.py\"; break; fi; done; if [ -z \"$s\" ]; then echo \"[session_start] 훅 스크립트를 찾지 못했습니다 (PLUGIN_ROOT 미치환 가능성 — health-check 스킬로 수동 점검 가능)\" >&2; exit 0; fi; for i in python3 python py; do if \"$i\" -c \"\" </dev/null >/dev/null 2>&1; then \"$i\" \"$s\"; exit 0; fi; done; echo \"[session_start] python 인터프리터를 찾지 못했습니다\" >&2; exit 0",
-            "statusMessage": "카카오페이증권 헬스체크 실행 중"
+            "statusMessage": "증권법 준법 점검 헬스체크 실행 중"
           }
         ]
       }

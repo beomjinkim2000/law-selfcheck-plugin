@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-설치 마법사 — 카카오페이증권 증권법 준법 점검 플러그인
+설치 마법사 — 증권법 준법 점검 플러그인
 
 실행 방법:
   python3 src/scripts/setup_wizard.py
@@ -45,7 +45,7 @@ _PLACEHOLDER = "YOUR_LAW_OC_KEY"
 def _print_header() -> None:
     print()
     print("=" * 60)
-    print("  카카오페이증권 증권법 준법 점검 플러그인 — 설치 마법사")
+    print("  증권법 준법 점검 플러그인 — 설치 마법사")
     print("=" * 60)
     print()
 

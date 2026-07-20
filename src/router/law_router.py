@@ -29,7 +29,7 @@ import argparse, hashlib, json, os, re, sys, time
 # LangSmith 계측 (개발용 관측 — 제출 필수 아님). 켜는 법(환경변수만, 키는 셸에서 export):
 #   export LANGSMITH_TRACING=true
 #   export LANGSMITH_API_KEY=<본인 키>      # 채팅·커밋·.env(제출물) 금지 — 셸 export만
-#   export LANGSMITH_PROJECT=kakaopay-compliance   # 선택(대시보드 프로젝트명)
+#   export LANGSMITH_PROJECT=law-selfcheck   # 선택(대시보드 프로젝트명)
 # 위 변수가 없으면 traceable은 아무 데이터도 보내지 않는다(성능·동작 영향 없음).
 # langsmith 미설치 환경에서도 no-op 폴백으로 안전(키 없어도 오류 없음).
 try:

@@ -1,8 +1,8 @@
 {
-  "name": "kakaopay-securities-plugin",
+  "name": "law-selfcheck-plugin",
   "version": "0.3.4",
-  "description": "카카오페이증권 전 직원(마케팅·상품·CS 현업 + 개발자 포함)이 고객에게 나가는 산출물(이벤트 카피·앱 푸시·공지·약관·화면 문구)을 게시·배포 전에 증권법 금지행위 사전 점검하는 플러그인. 자본시장법·금융소비자보호법 등 현행 법령 원문과 대조해 위반 소지를 1차 셀프체크 — 최종 판단은 준법팀. 인터뷰·triage·선례 참조·반박 패스·핸드오프를 포함한 11단계 파이프라인, SessionStart 훅 자동 상태 점검, 설치 마법사, 판정 선례 장부(compliance-log/decisions.md) 포함. 라우터 정밀 리랭크 온디맨드(--rerank-auto)·신규 법령 증분 반영(add_laws)·선례 유래 앵커 지속 수확(anchors.md 학습 장부 런타임 로드)·감독규정 6건 딥 편입(금융투자업규정·금소법 감독규정·증권 발행공시 규정 및 각 시행세칙 — 법제처 admrul, 11.4부터 full 편입)·인접법 딥 승격(유사수신법 전 조문)·health/doctor 리랭커 감지 지원 (v0.3.4).",
-  "author": "AX 인재전쟁 예선 참가자",
+  "description": "증권사 전 직원(마케팅·상품·CS 현업 + 개발자 포함)이 고객에게 나가는 산출물(이벤트 카피·앱 푸시·공지·약관·화면 문구)을 게시·배포 전에 증권법 금지행위 사전 점검하는 플러그인. 자본시장법·금융소비자보호법 등 현행 법령 원문과 대조해 위반 소지를 1차 셀프체크 — 최종 판단은 준법팀. 인터뷰·triage·선례 참조·반박 패스·핸드오프를 포함한 11단계 파이프라인, SessionStart 훅 자동 상태 점검, 설치 마법사, 판정 선례 장부(compliance-log/decisions.md) 포함. 라우터 정밀 리랭크 온디맨드(--rerank-auto)·신규 법령 증분 반영(add_laws)·선례 유래 앵커 지속 수확(anchors.md 학습 장부 런타임 로드)·감독규정 6건 딥 편입(금융투자업규정·금소법 감독규정·증권 발행공시 규정 및 각 시행세칙 — 법제처 admrul, 11.4부터 full 편입)·인접법 딥 승격(유사수신법 전 조문)·health/doctor 리랭커 감지 지원 (v0.3.4).",
+  "author": "beomjinkim2000",
   "skills": "./skills",
   "mcpServers": "./.mcp.json",
   "hooks": "./hooks/hooks.json"
